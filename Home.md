@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-We'll create a Visual Recognition custom classifier to identify issues with automobiles, such as a flat tire, broken window, or vandalism, and a server that will use this classifier given an uploaded image. We'll also create a mobile app that takes a picture of an automobile problem to sent to a server for classification.
+We will create a Watson Visual Recognition custom classifier to sort waste into three categories (landfill, recycling, compost). We will also create an IOS Application that can take a picture and sort the waste using the custom classifier.
 
 # Author
 
