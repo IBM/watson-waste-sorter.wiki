@@ -51,16 +51,12 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-Classify waste sent from your IOS app on Watson's Visual Recognition.
-
-## Blog Author
-
-Tommy Li
-
-## Blog Content
+* https://developer.ibm.com/code/?p=32385&preview=1&_ppp=ea325ac3f1
 
 # Links
 
-* [Watson Python SDK](https://github.com/watson-developer-cloud/python-sdk)                             
+* [Watson Python SDK](https://github.com/watson-developer-cloud/python-sdk)
+* [Watson Visual Recognition Demo](https://visual-recognition-demo.ng.bluemix.net/)
+* [How to sharpen Watson Visual Recognition results with simple preprocessing](https://www.ibm.com/blogs/bluemix/2017/03/sharpen-watson-visual-recognition-results/)
+* [Auto-Trash sorts garbage automatically at the TechCrunch Disrupt Hackathon](https://techcrunch.com/2016/09/13/auto-trash-sorts-garbage-automatically-at-the-techcrunch-disrupt-hackathon/)
+* [This Recycling Robot Uses Artificial Intelligence To Sort Your Recyclables](https://www.forbes.com/sites/jenniferhicks/2017/04/04/this-recycling-robot-uses-artificial-intelligence-to-sort-your-recyclables/)                           
