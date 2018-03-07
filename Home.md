@@ -16,7 +16,7 @@ We will create a Watson Visual Recognition custom classifier to sort waste into 
 
 # Author
 
-By Tommy Li
+By Tommy Li, Weiwei Liu, Xiaoguang Mo, Yanyan Han, Christina Zhu
 
 # Code
 
