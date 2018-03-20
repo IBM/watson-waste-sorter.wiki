@@ -1,6 +1,6 @@
 # Name
 
-Watson Waste Sorter
+Going green with Watson
 
 # Description
 
